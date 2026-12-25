@@ -8,7 +8,9 @@ A DASH stream offers the same video in several qualities. The player measures th
 
 ## Screenshots
 
-<!-- shots -->
+| Automatic quality | One quality |
+| :---: | :---: |
+| <img src="docs/screenshots/automatic.png" width="220" alt="Automatic quality"> | <img src="docs/screenshots/quality.png" width="220" alt="One quality"> |
 
 The video is [Sintel](https://durian.blender.org/), an open movie by the Blender Foundation (CC BY 3.0).
 
